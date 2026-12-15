@@ -1,0 +1,77 @@
+:root {
+  /* Stitch Brand & Accent */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-container: #eff6ff;
+  --color-on-primary-container: #1e3a8a;
+  --color-secondary: #d93f1e;
+  --color-coral: #ff5a36;
+  --color-coral-container: #ffede9;
+  --color-lime: #bdf531;
+  --color-lime-container: #ecfccb;
+
+  /* Brand Aliases */
+  --color-brand-primary: #2563eb;
+  --color-brand-primary-hover: #1d4ed8;
+  --color-brand-primary-soft: #eff6ff;
+  --color-brand-secondary: #1d4ed8;
+
+  /* Bento Pastels */
+  --color-bento-sky: #dcf0ff;
+  --color-bento-lavender: #eae6ff;
+  --color-bento-pink: #fce7f3;
+  --color-bento-cream: #fef3c7;
+
+  /* Ink & Neutrals */
+  --color-ink-950: #111827;
+  --color-ink-800: #1f2937;
+  --color-text-primary: #111827;
+  --color-text-secondary: #4b5563;
+  --color-text-muted: #525866;
+  --color-canvas: #f6f7fb;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f1f3f9;
+  --color-border: #e5e7eb;
+  --color-border-strong: #111827;
+
+  /* Semantic */
+  --color-success: #0e5c45;
+  --color-warning: #b7791f;
+  --color-danger: #c24155;
+  --color-info: #2563eb;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(17, 24, 39, 0.05);
+  --shadow-md: 0 6px 20px rgba(17, 24, 39, 0.08);
+  --shadow-lg: 0 14px 36px rgba(17, 24, 39, 0.12);
+  --shadow-glass: 0 12px 40px rgba(17, 24, 39, 0.10);
+
+  /* Glass tokens */
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --glass-bg-strong: rgba(255, 255, 255, 0.94);
+  --glass-border: #e5e7eb;
+  --glass-highlight: rgba(255, 255, 255, 0.65);
+  --glass-shadow: 0 12px 40px rgba(17, 24, 39, 0.08);
+  --glass-blur: 14px;
+  --glass-dark-bg: rgba(25, 18, 82, 0.48);
+  --glass-dark-border: rgba(255, 255, 255, 0.22);
+}

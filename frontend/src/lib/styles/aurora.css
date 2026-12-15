@@ -1,0 +1,30 @@
+.aurora-dark {
+  background:
+    radial-gradient(ellipse at 18% 15%, rgba(77, 215, 232, 0.18), transparent 45%),
+    radial-gradient(ellipse at 85% 85%, rgba(91, 75, 219, 0.35), transparent 50%),
+    linear-gradient(145deg, #1e3a8a 0%, #1d4ed8 55%, #2563eb 100%);
+}
+
+.brand-purple-gradient {
+  background:
+    radial-gradient(ellipse at 18% 15%, rgba(77, 215, 232, 0.18), transparent 45%),
+    radial-gradient(ellipse at 85% 85%, rgba(91, 75, 219, 0.35), transparent 50%),
+    linear-gradient(145deg, #1e3a8a 0%, #1d4ed8 55%, #2563eb 100%);
+}
+
+.aurora-canvas {
+  background-color: var(--color-canvas);
+}
+
+.aurora-feature-card {
+  background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 55%, #2563eb 100%);
+}
+
+.logo-strip-mask {
+  mask-image: linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%);
+}
+
+.cta-compound:hover .cta-arrow-icon {
+  transform: translate(2px, -2px) rotate(45deg);
+}
