@@ -166,7 +166,7 @@
 }
 
 .pill-nav[data-items='pill'] {
-  --pn-item-gap: 3px;
+  --pn-item-gap: 6px;
 }
 
 .pill-nav[data-items='pill'] .pill-nav__item {

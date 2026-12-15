@@ -43,7 +43,7 @@
 </script>
 
 <header class="sticky top-0 z-20 bg-surface border-b border-outline px-gutter-lg md:px-gutter-xl py-gutter-md">
-  <div class="flex items-center justify-between gap-gutter-md">
+  <div class="flex items-center justify-between gap-gutter-lg xl:gap-gutter-xl">
     <div class="flex items-center gap-gutter-md min-w-0">
       <button
         type="button"
@@ -56,11 +56,11 @@
         <span class="material-symbols-outlined text-title-md">menu</span>
       </button>
 
-      <span class="hidden sm:inline font-headline text-title-md text-on-surface truncate shrink-0">
+      <span class="hidden sm:inline xl:hidden font-headline text-title-md text-on-surface truncate shrink-0">
         {title}
       </span>
 
-      <form onsubmit={handleSearchSubmit} class="relative hidden md:block w-44 2xl:w-64">
+      <form onsubmit={handleSearchSubmit} class="relative hidden md:block w-48 2xl:w-64">
         <span class="material-symbols-outlined text-title-md text-on-surface-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">
           search
         </span>
@@ -69,13 +69,13 @@
           bind:value={searchQuery}
           placeholder="Search skills, mentors..."
           aria-label="Search skills, mentors and courses"
-          class="w-full min-h-[40px] pl-10 pr-gutter-md rounded-full bg-surface-subtle border border-outline text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-2 focus:ring-primary-container focus:outline-none"
+          class="w-full min-h-[42px] pl-10 pr-gutter-md rounded-full bg-surface-subtle border border-outline text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-2 focus:ring-primary-container focus:outline-none"
         />
       </form>
     </div>
 
     <!-- User PillNav Quick Navigation -->
-    <div class="hidden xl:flex items-center justify-center shrink-0">
+    <div class="hidden xl:flex items-center justify-center shrink-0 px-gutter-sm">
       <PillNav
         items={quickNavItems}
         activeHref={activeNavHref}
@@ -85,7 +85,7 @@
         }}
         theme="light"
         layout="joined"
-        size="sm"
+        size="md"
         surface="glass"
         itemStyle="pill"
         hoverEffect="fill"
